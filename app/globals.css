@@ -1,0 +1,37 @@
+/* ---- Tailwind ---- */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- Light tema: açık, modern palet ---- */
+:root {
+  --bg: #FFF6F1;           /* açık bej/şeftali */
+  --card: #ffffff;
+  --ink: #111827;          /* slate-900 benzeri */
+  --muted: #6b7280;        /* slate-500 */
+  --brand: #f06449;        /* turuncu-mercan */
+  --brand-ink: #ffffff;
+  --border: rgba(17, 24, 39, .10);
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* Kart & yumuşak gölge yardımcıları */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow:
+    0 1px 2px rgba(0,0,0,.04),
+    0 8px 24px rgba(0,0,0,.06);
+}
+
+/* Daha okunaklı link & başlık */
+a { text-underline-offset: 3px; }
+h1, h2, h3 { letter-spacing: -0.01em; }
+
+/* Form yazıları biraz daha tok */
+input, select, textarea { font-weight: 500; }

@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "lib": ["ES2020", "DOM"],            // ✅ DOM eklendi
+    "types": ["node"],
+    "typeRoots": ["./node_modules/@types"], // ✅ kökün @types'ını dışarıda bırak
+    "strict": true,
+    "outDir": "lib",
+    "esModuleInterop": true,
+    "skipLibCheck": true
+  },
+  "include": ["src"]
+}

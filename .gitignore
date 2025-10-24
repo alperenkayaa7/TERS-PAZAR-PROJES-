@@ -1,0 +1,12 @@
+# Bağımlılıklar
+/node_modules
+npm-debug.log
+
+# Firebase
+.firebase
+
+# Build dosyaları (Next.js için)
+.next/
+
+# İşletim Sistemi dosyaları
+.DS_Store

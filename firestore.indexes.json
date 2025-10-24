@@ -1,0 +1,70 @@
+{
+    "indexes": [
+      {
+        "collectionGroup": "buyerRequests",
+        "queryScope": "COLLECTION",
+        "fields": [
+          { "fieldPath": "status", "order": "ASCENDING" },
+          { "fieldPath": "createdAt", "order": "DESCENDING" }
+        ]
+      },
+      {
+        "collectionGroup": "buyerRequests",
+        "queryScope": "COLLECTION",
+        "fields": [
+          { "fieldPath": "city", "order": "ASCENDING" },
+          { "fieldPath": "status", "order": "ASCENDING" },
+          { "fieldPath": "createdAt", "order": "DESCENDING" }
+        ]
+      },
+      {
+        "collectionGroup": "buyerRequests",
+        "queryScope": "COLLECTION",
+        "fields": [
+          { "fieldPath": "budget", "order": "ASCENDING" },
+          { "fieldPath": "status", "order": "ASCENDING" },
+          { "fieldPath": "city", "order": "ASCENDING" }
+        ]
+      },
+      {
+        "collectionGroup": "buyerRequests",
+        "queryScope": "COLLECTION",
+        "fields": [
+          { "fieldPath": "budget", "order": "DESCENDING" },
+          { "fieldPath": "status", "order": "ASCENDING" },
+          { "fieldPath": "city", "order": "ASCENDING" }
+        ]
+      },
+  
+  
+  
+      {
+        "collectionGroup": "offers",
+        "queryScope": "COLLECTION",
+        "fields": [
+          { "fieldPath": "requestId", "order": "ASCENDING" },
+          { "fieldPath": "price", "order": "ASCENDING" }
+        ]
+      },
+
+      {
+        "collectionGroup": "offers",
+        "queryScope": "COLLECTION",
+        "fields": [
+          { "fieldPath": "sellerId", "order": "ASCENDING" },
+          { "fieldPath": "createdAt", "order": "DESCENDING" }
+        ]
+      },
+  
+      {
+        "collectionGroup": "offers",
+        "queryScope": "COLLECTION",
+        "fields": [
+          { "fieldPath": "sellerId", "order": "ASCENDING" },
+          { "fieldPath": "createdAt", "order": "ASCENDING" }
+        ]
+      }
+    ],
+    "fieldOverrides": []
+  }
+  
